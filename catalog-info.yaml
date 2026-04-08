@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-project-6
+  description: Some project
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: paude-project
+  owner: user:default/theofanispetkos
+  lifecycle: experimental
+  workBranch: my-feature
+  repoUrl: https://github.com/fpetk-rolling-demo/my-project-6
+  githubServer: github.com
+  repoOwner: fpetk-rolling-demo
+  repoName: my-project-6
